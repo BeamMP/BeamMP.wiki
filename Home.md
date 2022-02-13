@@ -2,6 +2,8 @@
 
 Welcome to the BeamNG.drive Multiplayer Mod wiki!
 
+** Our Wiki have been moved and redeveloped at: [https://wiki.beammp.com/en/home](https://wiki.beammp.com/en/home)
+
 ***
 
 # Contents
